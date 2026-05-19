@@ -1,0 +1,11 @@
+[project]
+name = "nexus-ai-gateway"
+version = "0.1.0"
+description = "API Gateway para modelos de IA protegido con Rate Limiting distribuido y Sliding Window Log."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.1",
+    "redis>=7.4.0",
+    "uvicorn>=0.47.0",
+]
